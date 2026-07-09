@@ -603,8 +603,10 @@
 // ─────────────────────────────────────────────
 // CONFIG
 // ─────────────────────────────────────────────
-const SUPA_URL = 'https://wqlmnczxbjjbaiqpvntl.supabase.co';
-const SUPA_KEY = 'sb_publishable__nghroVbBzcciA9C2Paw2g__ERoeqYO';
+// Fill these in with your own Supabase project's URL and anon/publishable key.
+// Run schema.sql in that project's SQL editor first to create the matching tables.
+const SUPA_URL = 'YOUR_SUPABASE_URL';
+const SUPA_KEY = 'YOUR_SUPABASE_ANON_KEY';
 const db = supabase.createClient(SUPA_URL, SUPA_KEY);
 
 // ─────────────────────────────────────────────
